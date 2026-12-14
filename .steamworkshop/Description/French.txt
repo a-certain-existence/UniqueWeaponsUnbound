@@ -32,7 +32,7 @@ Modifier les traits n'est pas gratuit. Le système de coût utilise la recette d
 [h2]Trois façons de personnaliser[/h2]
 [list]
 [*][b]Bouton de commande de l'arme :[/b] sélectionnez une arme au sol, cliquez sur le bouton Personnaliser, puis choisissez un colon
-[*][b]Menu de l'établi :[/b] sélectionnez un colon puis faites un clic droit sur un établi pour personnaliser son arme équipée ou transportée
+[*][b]Menu de l'établi :[/b] sélectionnez un colon puis faites un clic droit sur un établi pour personnaliser ses armes équipées ou transportées
 [*][b]Menu de l'arme au sol :[/b] faites un clic droit sur une arme au sol pour envoyer un colon vers l'établi approprié le plus proche
 [/list]
 
@@ -47,7 +47,7 @@ La personnalisation est conditionnée par trois niveaux de recherche, qui reflè
 [h2]Prise en charge du DLC Ideology[/h2]
 [list]
 [*]Les reliques Ideology peuvent être personnalisées tout en conservant leur statut de relique
-[*]Les noms des reliques restent verrouillés et ne peuvent être modifiés que lors de la création ou de la réforme d'une idéoligion, comme prévu
+[*]Les noms des reliques restent verrouillés et ne peuvent être modifiés que lors de la réforme d'une idéoligion, comme prévu
 [*]Les superpositions de couleur de l'idéoligion et de couleur favorite apparaissent dans le sélecteur de couleur
 [/list]
 

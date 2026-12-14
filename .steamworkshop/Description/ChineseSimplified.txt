@@ -44,7 +44,7 @@
 [*][b]「特化武器精密装配」：[/b]太空时代、极致科技与超凡科技武器，于精密装配台使用（需要科研蓝图）。
 [/olist]
 
-[h2]Ideology DLC支持[/h2]
+[h2]文化DLC支持[/h2]
 [list]
 [*]文化圣物可以自定义，同时保留其圣物身份。
 [*]圣物名称保持锁定，只能通过改革文化来更改，这是设计使然。
@@ -55,21 +55,21 @@
 [hr][/hr]
 [h1]模组兼容性[/h1]
 [list]
-[*]可安全添加至现有存档。
-[*]可安全地从存档中移除（仅会出现可忽略的红色错误）。
+[*]可以放心加入现有存档。
+[*]可以放心从存档中移除（仅会出现可忽略的红色错误）。
 [*]自动兼容添加新特化武器、武器特性或制作配方的模组，不依赖任何硬编码的def引用。
 [*]继承原版武器配方的模组工作台会被自动识别。
-[*]兼容[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url]、Ideology、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=927155256]Simple sidearms[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3550576656]Make it Unique[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464]Alpha Armoury[/url]。
+[*]兼容[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url]、文化DLC、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=927155256]Simple sidearms[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3550576656]Make it Unique[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464]Alpha Armoury[/url]。
 [*]模组作者可通过纯XML规则或自定义C# worker来扩展成本计算流程（详见[url=https://github.com/sam-hunt/UniqueWeaponsUnbound/blob/main/MODDERS.md]模组作者指南[/url]）。目前XML API还比较基础，但很快会迎来重大升级。
 [/list]
 
 [hr][/hr]
 [h1]常见问题[/h1]
-[b]问：我需要Odyssey DLC吗？[/b]
-答：是的。本模组基于Odyssey的特化武器系统构建。
+[b]问：我需要奥德赛DLC吗？[/b]
+答：是的。本模组基于奥德赛的特化武器系统构建。
 
 [b]问：为什么我无法自定义[武器名称]？[/b]
-答：只有支持原版特化武器系统的武器才能被自定义。Odyssey定义了一份[url=https://rimworldwiki.com/wiki/Unique_weapons]有限的可用武器列表[/url]，模组也可以自由添加自己的武器。如果某件武器不在该列表中，这是由本体游戏（或添加该武器的模组）决定的，与本模组无关。
+答：只有支持原版特化武器系统的武器才能被自定义。奥德赛定义了一份[url=https://rimworldwiki.com/wiki/Unique_weapons]有限的可用武器列表[/url]，模组也可以自由添加自己的武器。如果某件武器不在该列表中，这是由本体游戏（或添加该武器的模组）决定的，与本模组无关。
 
 [b]问：我可以自定义其他模组添加的武器吗？[/b]
 答：如果该模组使用原版的CompUniqueWeapon系统添加特化武器，就会自动获得支持。成本会根据武器的制作配方计算。

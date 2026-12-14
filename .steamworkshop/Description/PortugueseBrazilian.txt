@@ -47,7 +47,7 @@ A personalização é liberada por três níveis de pesquisa que espelham a prog
 [h2]Suporte à DLC Ideology[/h2]
 [list]
 [*]Relíquias de Ideologia podem ser personalizadas sem perder seu status de relíquia
-[*]Os nomes de relíquias continuam bloqueados e só podem ser alterados por meio da reforma da ideologia, como pretendido
+[*]Os nomes de relíquias continuam bloqueados e só podem ser alterados pela reforma da ideologia, como pretendido
 [*]As sobreposições de cor da ideologia e da cor favorita aparecem no seletor de cores
 [/list]
 
@@ -55,8 +55,8 @@ A personalização é liberada por três níveis de pesquisa que espelham a prog
 [hr][/hr]
 [h1]Compatibilidade com Mods[/h1]
 [list]
-[*]Seguro para adicionar a jogos salvos existentes
-[*]Seguro para remover de jogos salvos (apenas erros em vermelho que podem ser ignorados com segurança)
+[*]Adicionar a jogos salvos existentes é seguro
+[*]Remover de jogos salvos é seguro (só erros em vermelho que podem ser ignorados)
 [*]Compatível automaticamente com mods que adicionam novas armas únicas, novas características de armas ou novas receitas de fabricação. Nenhuma referência fixa a defs no código
 [*]Bancadas de trabalho de mods que herdam receitas de armas do jogo base são detectadas automaticamente
 [*]Funciona com [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url], Ideology, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=927155256]Simple sidearms[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3550576656]Make it Unique[/url], [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464]Alpha Armoury[/url]

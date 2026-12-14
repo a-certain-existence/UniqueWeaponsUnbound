@@ -59,7 +59,7 @@
 [*]可安全從存檔中移除(只會出現可忽略的紅色錯誤)。
 [*]自動相容於加入新獨特武器、武器特質或製作配方的模組，不依賴任何寫死的def參照。
 [*]繼承原版武器配方的模組工作桌會被自動辨識。
-[*]相容[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url]、Ideology、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=927155256]Simple sidearms[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3550576656]Make it Unique[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464]Alpha Armoury[/url]。
+[*]相容[url=https://steamcommunity.com/sharedfiles/filedetails/?id=2890901044]CE[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=1279012058]PUAH[/url]、「理念」、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=927155256]Simple sidearms[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3550576656]Make it Unique[/url]、[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3622294464]Alpha Armoury[/url]。
 [*]模組作者可透過純XML規則或自訂C# worker來擴充成本計算流程(詳見[url=https://github.com/sam-hunt/UniqueWeaponsUnbound/blob/main/MODDERS.md]模組作者指南[/url])。目前XML API還相當基礎，但很快就會有大幅改進。
 [/list]
 
@@ -75,7 +75,7 @@
 答：如果該模組使用原版的CompUniqueWeapon系統加入獨特武器，就會自動獲得支援。成本會依武器的製作配方計算。
 
 [b]問：這樣會不會破壞平衡？[/b]
-答：這取決於你自己。預設設定需要研究、對應的工作桌，以及有實際分量的材料成本。想要更有挑戰，可以調高成本倍率；想要更輕鬆，可以調低設定或跳過相關研究。你的殖民地，你說了算。
+答：這取決於你自己。預設設定需要研究、對應的工作桌，以及有實際分量的材料成本。想要更有挑戰，可以調高成本倍率。想要更輕鬆，可以調低設定或跳過相關研究。你的殖民地，你說了算。
 
 [b]問：可以安全地中斷自訂工作嗎？[/b]
 答：可以。每一次特質變更都是獨立的製作工作。中斷不會損失資源。未完成的工作只會被直接取消。
