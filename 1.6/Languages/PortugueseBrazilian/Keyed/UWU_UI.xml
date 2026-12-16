@@ -66,7 +66,7 @@
   <!-- EN: no unique variant -->
   <UWU_DevNoUniqueVariant>nenhuma variante única</UWU_DevNoUniqueVariant>
   <!-- EN: base variant upgrades disabled -->
-  <UWU_DevDefConversionDisabled>melhorias da variante base desativadas</UWU_DevDefConversionDisabled>
+  <UWU_DevDefConversionDisabled>conversão da variante base desativada</UWU_DevDefConversionDisabled>
   <!-- {0} = tech level label (TechLevel_* : Ultra, Arquotecnológico, ...) -->
   <!-- EN: {0} is beyond comprehension -->
   <UWU_DevTechLevelBeyondComprehension>{0} está além da compreensão</UWU_DevTechLevelBeyondComprehension>
@@ -353,7 +353,7 @@
   <UWU_MinimumQuality>Qualidade mínima da arma: {0}</UWU_MinimumQuality>
   <!-- "Horrível" is QualityCategory_Awful. -->
   <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
-  <UWU_MinimumQualityDesc>A menor qualidade que uma arma pode ter para ainda ser personalizada. Em horrível, toda arma é aceita. Padrão: {0}.</UWU_MinimumQualityDesc>
+  <UWU_MinimumQualityDesc>A menor qualidade que uma arma pode ter para ainda ser personalizada. No nível horrível, qualquer arma é aceita. Padrão: {0}.</UWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <UWU_RequireCustomizationResearch>Exigir pesquisa de personalização</UWU_RequireCustomizationResearch>
   <!-- {0} = unique smithing, {1} = unique machining, {2} = unique fabrication (research labels) -->
@@ -509,7 +509,7 @@
   <!-- EN: Sweep -->
   <UWU_HaulPlannerSweep>Varredura</UWU_HaulPlannerSweep>
   <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
-  <UWU_HaulPlannerSweepDesc>Os colonos planejarão com antecedência, usando o espaço livre do inventário para carregar mais de uma vez e seguindo um trajeto mais curto entre as coletas. Isso exige muito menos viagens que o modo Sequencial e quase não afeta o desempenho.</UWU_HaulPlannerSweepDesc>
+  <UWU_HaulPlannerSweepDesc>Os colonos planejarão com antecedência, usando o espaço livre do inventário para carregar mais itens de uma só vez e seguindo um trajeto mais curto entre as coletas. Isso exige muito menos viagens que o modo Sequencial e quase não afeta o desempenho.</UWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <UWU_HaulPlannerThorough>Minucioso</UWU_HaulPlannerThorough>
   <!-- The English em dash is avoided entirely: vanilla pt-BR uses em and en

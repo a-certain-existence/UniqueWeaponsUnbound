@@ -262,7 +262,7 @@
   <!-- EN: Minimum weapon quality: {0} -->
   <UWU_MinimumQuality>最低武器品質：{0}</UWU_MinimumQuality>
   <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
-  <UWU_MinimumQualityDesc>武器至少要達到此品質才能自訂。設為糟糕時，所有武器都符合。預設值：{0}。</UWU_MinimumQualityDesc>
+  <UWU_MinimumQualityDesc>武器至少要達到此品質才能自訂。設為「糟糕」時，所有武器都符合。預設值：{0}。</UWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <UWU_RequireCustomizationResearch>需要自訂研究</UWU_RequireCustomizationResearch>
   <!-- EN: When enabled, a weapon can only be customized after researching {0}, {1} or {2}, depending on its tech level. When disabled, these projects will be hidden from the research window. Default: {3}. -->
@@ -399,10 +399,10 @@
   <!-- EN: Sweep -->
   <UWU_HaulPlannerSweep>集中</UWU_HaulPlannerSweep>
   <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
-  <UWU_HaulPlannerSweepDesc>殖民者會預先規劃，利用剩餘的攜帶空間一次搬運更多，並在各個取件點之間走較短的路線。往返次數遠少於循序，對效能幾乎沒有影響。</UWU_HaulPlannerSweepDesc>
+  <UWU_HaulPlannerSweepDesc>殖民者會預先規劃，利用剩餘的攜帶空間一次搬運更多，並在各個取件點之間走較短的路線。往返次數遠少於「循序」，對效能幾乎沒有影響。</UWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <UWU_HaulPlannerThorough>徹底</UWU_HaulPlannerThorough>
   <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
-  <UWU_HaulPlannerThoroughDesc>與集中相似，但有多堆材料可選時，殖民者還會權衡該從哪幾堆取用，而不是一律取最近的。規劃較慢，但在材料分散或負重吃緊時，通常能找出最短的路線。搬運過於複雜而無法完整分析時，會退回使用集中。</UWU_HaulPlannerThoroughDesc>
+  <UWU_HaulPlannerThoroughDesc>與「集中」相似，但有多堆材料可選時，殖民者還會權衡該從哪幾堆取用，而不是一律取最近的。規劃較慢，但在材料分散或負重吃緊時，通常能找出最短的路線。搬運過於複雜而無法完整分析時，會退回使用「集中」。</UWU_HaulPlannerThoroughDesc>
 
 </LanguageData>

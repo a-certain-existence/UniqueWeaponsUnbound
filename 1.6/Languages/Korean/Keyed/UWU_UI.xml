@@ -129,7 +129,7 @@
   <!-- EN: Only on weapons held by hostiles -->
   <UWU_OnlyOnHostiles>적이 든 무기에만 있음</UWU_OnlyOnHostiles>
   <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
-  <UWU_LastTraitSourceWarning>경고: 이 특성이 있는 무기는 이것뿐입니다. 특성을 제거하면 이 특성이 있는 다른 무기를 찾기 전까지 다른 무기에 추가할 수 없습니다.</UWU_LastTraitSourceWarning>
+  <UWU_LastTraitSourceWarning>경고: 이 특성을 가진 무기는 이 무기뿐입니다. 특성을 제거하면 같은 특성을 가진 무기를 새로 찾기 전까지 다른 무기에 이 특성을 추가할 수 없습니다.</UWU_LastTraitSourceWarning>
   <!-- EN: No traits match your search. -->
   <UWU_NoTraitsMatchSearch>검색과 일치하는 특성이 없습니다.</UWU_NoTraitsMatchSearch>
   <!-- EN: No traits available yet.\n\nFind unique weapons through quests or exploration to unlock their traits. -->
@@ -255,7 +255,7 @@
   <!-- EN: Rare trait cost cap: {0}x -->
   <UWU_RarityCostCap>희귀 특성 비용 상한: {0}배</UWU_RarityCostCap>
   <!-- EN: A trait's rarity is how rarely it appears on unique weapons found in the world. Rarer traits cost more, up to this many times their base cost. At 1x, rarity does not affect cost. Default: {0}x. -->
-  <UWU_RarityCostCapDesc>특성의 희귀도는 세상에서 발견되는 고유 무기에 그 특성이 얼마나 드물게 나타나는지를 뜻합니다. 희귀한 특성일수록 비용이 늘어나며, 최대 기본 비용의 이 배수까지 오릅니다. 1배일 때는 희귀도가 비용에 영향을 주지 않습니다. 기본값: {0}배.</UWU_RarityCostCapDesc>
+  <UWU_RarityCostCapDesc>특성의 희귀도는 자연적으로 생성되는 고유 무기에 그 특성이 얼마나 드물게 나타나는지를 뜻합니다. 희귀한 특성일수록 비용이 늘어나며, 최대 기본 비용의 이 배수까지 오릅니다. 1배일 때는 희귀도가 비용에 영향을 주지 않습니다. 기본값: {0}배.</UWU_RarityCostCapDesc>
   <!-- EN: Advanced trait minimum cost: {0}% -->
   <UWU_ComplexityFloorScale>고급 특성 최소 비용: {0}%</UWU_ComplexityFloorScale>
   <!-- EN: Spacer-tech traits will always cost a minimum number of advanced components, even on weapons made without components, such as melee weapons and bows. At 0%, there is no minimum. Default: {0}%. -->
@@ -357,7 +357,7 @@
   <!-- EN: Allow making weapons unique -->
   <UWU_AllowDefConversion>무기를 고유 무기로 바꾸기 허용</UWU_AllowDefConversion>
   <!-- EN: When enabled, adding a trait to a weapon that is not unique will turn it into its unique version, and removing every trait will turn it back. When disabled, only weapons that are already unique can be customized, and one with no traits left will stay unique. Default: {0}. -->
-  <UWU_AllowDefConversionDesc>활성화하면 고유 무기가 아닌 무기에 특성을 추가할 때 고유 무기 버전으로 바뀌고, 특성을 모두 제거하면 원래대로 돌아옵니다. 비활성화하면 이미 고유 무기인 무기만 개조할 수 있고, 특성을 모두 제거해도 특성 없는 고유 무기로 남습니다. 기본값: {0}.</UWU_AllowDefConversionDesc>
+  <UWU_AllowDefConversionDesc>활성화하면 고유 무기가 아닌 무기에 특성을 추가할 때 고유 무기로 바뀌고, 특성을 모두 제거하면 원래대로 돌아옵니다. 비활성화하면 이미 고유 무기인 무기만 개조할 수 있고, 특성을 모두 제거해도 특성 없는 고유 무기로 남습니다. 기본값: {0}.</UWU_AllowDefConversionDesc>
   <!-- EN: Enable {0} color options -->
   <UWU_EnableIdeoColors>{0} 색상 옵션 활성화</UWU_EnableIdeoColors>
   <!-- EN: Show {0} and miscellaneous color palettes in the weapon customization color picker. Default: {1}. -->
@@ -373,7 +373,7 @@
   <!-- EN: Enforce lone trait restrictions -->
   <UWU_EnforceSoleTrait>단독 특성 제한 적용</UWU_EnforceSoleTrait>
   <!-- EN: Some traits never appear as the only trait on a unique weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
-  <UWU_EnforceSoleTraitDesc>일부 특성은 세상에서 발견되는 고유 무기에서 유일한 특성으로 나타나지 않습니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 기본값: {0}.</UWU_EnforceSoleTraitDesc>
+  <UWU_EnforceSoleTraitDesc>일부 특성은 자연적으로 생성되는 고유 무기에서 유일한 특성으로 나타나지 않습니다. 활성화하면 개조에도 같은 제한이 적용됩니다. 기본값: {0}.</UWU_EnforceSoleTraitDesc>
   <!-- EN: Trait count limit -->
   <UWU_TraitLimit>특성 개수 제한</UWU_TraitLimit>
   <!-- EN: The number of traits a weapon can have. -->
@@ -381,7 +381,7 @@
   <!-- EN: Three traits -->
   <UWU_TraitLimitVanilla>특성 세 개</UWU_TraitLimitVanilla>
   <!-- EN: Unique weapons found in the world never have more than three traits. The same limit will apply to customization. -->
-  <UWU_TraitLimitVanillaDesc>세상에서 발견되는 고유 무기의 특성은 최대 세 개입니다. 개조에도 같은 제한이 적용됩니다.</UWU_TraitLimitVanillaDesc>
+  <UWU_TraitLimitVanillaDesc>자연적으로 생성되는 고유 무기의 특성은 최대 세 개입니다. 개조에도 같은 제한이 적용됩니다.</UWU_TraitLimitVanillaDesc>
   <!-- {0} = the limit for each quality, awful first, slash-separated, e.g. 0/0/0/1/2/3/3 -->
   <!-- EN: Based on the weapon's quality ({0}) -->
   <UWU_TraitLimitByQuality>무기의 품질 기준 ({0})</UWU_TraitLimitByQuality>

@@ -167,7 +167,7 @@
   <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <UWU_BailWeaponLost>{0}のカスタマイズが中断されました: 武器が失われました.</UWU_BailWeaponLost>
   <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
-  <UWU_BailWeaponInaccessible>{0}のカスタマイズが中断されました: 武器を扱えなくなりました.</UWU_BailWeaponInaccessible>
+  <UWU_BailWeaponInaccessible>{0}のカスタマイズが中断されました: 武器に手が届かなくなりました.</UWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
   <UWU_BailIngredientLost>{0}のカスタマイズが中断されました: 運搬中に材料が失われました.</UWU_BailIngredientLost>
   <!-- EN: {0} customization interrupted: a required ingredient became unreachable. -->
@@ -355,7 +355,7 @@
   <!-- EN: Some traits, such as gold inlay and tox rounds, set the color of the weapon. When enabled, a weapon with one of these traits will always use that color. When disabled, adding the trait will select its color, but any other color can be picked instead. Default: {0}. -->
   <UWU_EnforceTraitColorsDesc>金の象眼や毒弾など,一部の特性は武器の色を決めます.有効にすると,これらの特性を持つ武器は常にその色になります.無効にすると,特性を追加したときにその色が選ばれますが,ほかの色に変えることもできます.デフォルト: {0}.</UWU_EnforceTraitColorsDesc>
   <!-- EN: Enforce lone trait restrictions -->
-  <UWU_EnforceSoleTrait>単独特性の制限を適用</UWU_EnforceSoleTrait>
+  <UWU_EnforceSoleTrait>唯一の特性の制限を適用</UWU_EnforceSoleTrait>
   <!-- EN: Some traits never appear as the only trait on a unique weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
   <UWU_EnforceSoleTraitDesc>世界で見つかるユニークな武器では,一部の特性が唯一の特性として付くことはありません.有効にすると,カスタマイズでも同じ制限が適用されます.デフォルト: {0}.</UWU_EnforceSoleTraitDesc>
   <!-- EN: Trait count limit -->

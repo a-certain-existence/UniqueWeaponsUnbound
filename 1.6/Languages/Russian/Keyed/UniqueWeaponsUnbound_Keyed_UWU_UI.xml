@@ -10,7 +10,7 @@
   <!-- EN: no suitable workbench -->
   <UWU_NoSuitableWorkbench>нет подходящего верстака</UWU_NoSuitableWorkbench>
   <!-- EN: requires {0} quality or better -->
-  <UWU_RequiresMinimumQuality>требуется качество {0} или выше</UWU_RequiresMinimumQuality>
+  <UWU_RequiresMinimumQuality>требуется качество «{0}» или выше</UWU_RequiresMinimumQuality>
   <!-- Skill check rejections (a pawn's own skill shortfall reuses vanilla SkillTooLow) -->
   <!-- EN: requires {0} expertise -->
   <UWU_RequiresExpertise>требуется мастерство «{0}»</UWU_RequiresExpertise>
@@ -66,7 +66,7 @@
   <!-- EN: Weapon colors -->
   <UWU_WeaponColors>Цвета оружия</UWU_WeaponColors>
   <!-- EN: Ideology colors -->
-  <UWU_IdeologyColors>Цвета идеологии</UWU_IdeologyColors>
+  <UWU_IdeologyColors>Цвета идеолигии</UWU_IdeologyColors>
   <!-- EN: Structure colors -->
   <UWU_StructureColors>Цвета конструкций</UWU_StructureColors>
   <!-- Dialog: Cost display -->
@@ -83,13 +83,13 @@
   <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
   <UWU_NotEnoughMaterials>Часть ингредиентов отсутствует, запрещена, зарезервирована кем-то другим или вне досягаемости этого поселенца.</UWU_NotEnoughMaterials>
   <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
-  <UWU_CouldNotStartPlanInfeasible>Не удалось настроить {0}: невозможно собрать достаточно ингредиентов.</UWU_CouldNotStartPlanInfeasible>
+  <UWU_CouldNotStartPlanInfeasible>Не удалось настроить оружие «{0}»: невозможно собрать достаточно ингредиентов.</UWU_CouldNotStartPlanInfeasible>
   <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
-  <UWU_CouldNotStartReservationConflict>Не удалось настроить {0}: не удаётся зарезервировать {1} x{2}.</UWU_CouldNotStartReservationConflict>
+  <UWU_CouldNotStartReservationConflict>Не удалось настроить оружие «{0}»: не удаётся зарезервировать {1} x{2}.</UWU_CouldNotStartReservationConflict>
   <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
-  <UWU_CouldNotStartReservationConflictHeldBy>Не удалось настроить {0}: {1} x{2} зарезервировано за {3}.</UWU_CouldNotStartReservationConflictHeldBy>
+  <UWU_CouldNotStartReservationConflictHeldBy>Не удалось настроить оружие «{0}»: {1} x{2} зарезервировано за {3}.</UWU_CouldNotStartReservationConflictHeldBy>
   <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
-  <UWU_CouldNotStartInternalError>Не удалось настроить {0}: произошла ошибка. Для получения подробной информации посмотрите журнал.</UWU_CouldNotStartInternalError>
+  <UWU_CouldNotStartInternalError>Не удалось настроить оружие «{0}»: произошла ошибка. Для получения подробной информации посмотрите журнал.</UWU_CouldNotStartInternalError>
   <!-- Trait tooltips -->
   <!-- EN: Effects: -->
   <UWU_Effects>Эффекты:</UWU_Effects>
@@ -111,7 +111,7 @@
   <!-- EN: Maximum traits reached -->
   <UWU_MaxTraitsReached>Достигнут лимит свойств</UWU_MaxTraitsReached>
   <!-- EN: Conflicts with {0} -->
-  <UWU_ConflictsWith>Конфликтует с {0}</UWU_ConflictsWith>
+  <UWU_ConflictsWith>Конфликтует со свойством «{0}»</UWU_ConflictsWith>
   <!-- EN: Cannot be the only trait -->
   <UWU_CannotBeOnlyTrait>Не может быть единственным свойством</UWU_CannotBeOnlyTrait>
   <!-- EN: Only on weapons held by hostiles -->
@@ -135,55 +135,55 @@
   <UWU_ColorFallback>синий</UWU_ColorFallback>
   <!-- Jobs -->
   <!-- EN: customizing {0}. -->
-  <UWU_CustomizingWeapon>настраивает {0}</UWU_CustomizingWeapon>
+  <UWU_CustomizingWeapon>настраивает оружие «{0}»</UWU_CustomizingWeapon>
   <!-- EN: adding {0} to {1}. -->
-  <UWU_AddingTrait>добавляет {0} к {1}</UWU_AddingTrait>
+  <UWU_AddingTrait>добавляет свойство «{0}» оружию «{1}»</UWU_AddingTrait>
   <!-- EN: removing {0} from {1}. -->
-  <UWU_RemovingTrait>удаляет {0} из {1}</UWU_RemovingTrait>
+  <UWU_RemovingTrait>удаляет свойство «{0}» у оружия «{1}»</UWU_RemovingTrait>
   <!-- EN: customizing appearance of {0}. -->
   <UWU_ApplyingCosmetics>меняет внешний вид {0}</UWU_ApplyingCosmetics>
   <!-- EN: placing {0} on {1}. -->
-  <UWU_PlacingWeapon>размещает {0} на {1}</UWU_PlacingWeapon>
+  <UWU_PlacingWeapon>кладёт оружие «{0}» на {1}</UWU_PlacingWeapon>
   <!-- EN: gathering ingredients for {0}. -->
-  <UWU_GatheringMaterials>собирает ингредиенты для {0}</UWU_GatheringMaterials>
+  <UWU_GatheringMaterials>собирает ингредиенты для оружия «{0}»</UWU_GatheringMaterials>
   <!-- EN: admiring work. -->
   <UWU_AdmiringWork>любуется работой</UWU_AdmiringWork>
   <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be added. -->
-  <UWU_IngredientShortfall>Настройка {0} прервана: ингредиенты были потеряны до того, как удалось добавить {1}.</UWU_IngredientShortfall>
+  <UWU_IngredientShortfall>Настройка оружия «{0}» прервана: ингредиенты были потеряны до добавления свойства «{1}».</UWU_IngredientShortfall>
   <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
-  <UWU_BailWorkbenchUnavailable>Настройка {0} прервана: верстак больше недоступен.</UWU_BailWorkbenchUnavailable>
+  <UWU_BailWorkbenchUnavailable>Настройка оружия «{0}» прервана: верстак больше недоступен.</UWU_BailWorkbenchUnavailable>
   <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
-  <UWU_BailWorkbenchUnreachable>Настройка {0} прервана: верстак стал недосягаем.</UWU_BailWorkbenchUnreachable>
+  <UWU_BailWorkbenchUnreachable>Настройка оружия «{0}» прервана: верстак стал недосягаем.</UWU_BailWorkbenchUnreachable>
   <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
-  <UWU_BailWorkbenchInactive>Настройка {0} прервана: верстак обесточен или у него нет топлива.</UWU_BailWorkbenchInactive>
+  <UWU_BailWorkbenchInactive>Настройка оружия «{0}» прервана: верстак обесточен или у него нет топлива.</UWU_BailWorkbenchInactive>
   <!-- EN: {0} customization interrupted: the weapon was lost. -->
-  <UWU_BailWeaponLost>Настройка {0} прервана: оружие утеряно.</UWU_BailWeaponLost>
+  <UWU_BailWeaponLost>Настройка оружия «{0}» прервана: оружие утеряно.</UWU_BailWeaponLost>
   <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
-  <UWU_BailWeaponInaccessible>Настройка {0} прервана: оружие больше недоступно.</UWU_BailWeaponInaccessible>
+  <UWU_BailWeaponInaccessible>Настройка оружия «{0}» прервана: оружие больше недоступно.</UWU_BailWeaponInaccessible>
   <!-- EN: {0} customization interrupted: an ingredient was lost while hauling. -->
-  <UWU_BailIngredientLost>Настройка {0} прервана: ингредиент потерян при переноске.</UWU_BailIngredientLost>
+  <UWU_BailIngredientLost>Настройка оружия «{0}» прервана: ингредиент потерян при переноске.</UWU_BailIngredientLost>
   <!-- EN: {0} customization interrupted: a required ingredient became unreachable. -->
-  <UWU_BailIngredientUnreachable>Настройка {0} прервана: необходимый ингредиент стал недосягаем.</UWU_BailIngredientUnreachable>
+  <UWU_BailIngredientUnreachable>Настройка оружия «{0}» прервана: необходимый ингредиент стал недосягаем.</UWU_BailIngredientUnreachable>
   <!-- EN: {0} customization interrupted: no room near the workbench to place an ingredient. -->
-  <UWU_BailIngredientPlacementFailed>Настройка {0} прервана: рядом с верстаком нет места для размещения ингредиента.</UWU_BailIngredientPlacementFailed>
+  <UWU_BailIngredientPlacementFailed>Настройка оружия «{0}» прервана: рядом с верстаком нет места для размещения ингредиента.</UWU_BailIngredientPlacementFailed>
   <!-- EN: {0} customization interrupted: could not pick up the weapon. -->
-  <UWU_BailCarryStartFailed>Настройка {0} прервана: не удалось поднять оружие.</UWU_BailCarryStartFailed>
+  <UWU_BailCarryStartFailed>Настройка оружия «{0}» прервана: не удалось поднять оружие.</UWU_BailCarryStartFailed>
   <!-- EN: {0} customization interrupted: an error occurred while adding {1}. -->
-  <UWU_BailOpAddTraitFailed>Настройка {0} прервана: произошла ошибка при добавлении {1}.</UWU_BailOpAddTraitFailed>
+  <UWU_BailOpAddTraitFailed>Настройка оружия «{0}» прервана: произошла ошибка при добавлении свойства «{1}».</UWU_BailOpAddTraitFailed>
   <!-- EN: {0} customization interrupted: an error occurred while removing {1}. -->
-  <UWU_BailOpRemoveTraitFailed>Настройка {0} прервана: произошла ошибка при удалении {1}.</UWU_BailOpRemoveTraitFailed>
+  <UWU_BailOpRemoveTraitFailed>Настройка оружия «{0}» прервана: произошла ошибка при удалении свойства «{1}».</UWU_BailOpRemoveTraitFailed>
   <!-- EN: {0} customization interrupted: an error occurred while applying cosmetic changes. -->
-  <UWU_BailOpCosmeticsFailed>Настройка {0} прервана: произошла ошибка при применении косметических изменений.</UWU_BailOpCosmeticsFailed>
+  <UWU_BailOpCosmeticsFailed>Настройка оружия «{0}» прервана: произошла ошибка при применении косметических изменений.</UWU_BailOpCosmeticsFailed>
   <!-- EN: {0} customization failed unexpectedly. -->
-  <UWU_BailUnexpected>Настройка {0} неожиданно прервалась.</UWU_BailUnexpected>
+  <UWU_BailUnexpected>Настройка оружия «{0}» неожиданно прервалась.</UWU_BailUnexpected>
   <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
-  <UWU_BailDialogOpenFailed>Настройка {0} прервана: не удалось открыть окно настройки. Для получения подробной информации посмотрите журнал.</UWU_BailDialogOpenFailed>
+  <UWU_BailDialogOpenFailed>Настройка оружия «{0}» прервана: не удалось открыть окно настройки. Для получения подробной информации посмотрите журнал.</UWU_BailDialogOpenFailed>
   <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
-  <UWU_DialogErrored>Окно настройки {0} закрыто из-за ошибки. Для получения подробной информации посмотрите журнал.</UWU_DialogErrored>
+  <UWU_DialogErrored>Окно настройки оружия «{0}» закрыто из-за ошибки. Для получения подробной информации посмотрите журнал.</UWU_DialogErrored>
   <!-- EN: {0} was customized, but its abilities could not be updated. See error log for more information. -->
-  <UWU_FinalizeAbilitySyncFailed>{0} настроен, но не удалось обновить его способности. Для получения подробной информации посмотрите журнал.</UWU_FinalizeAbilitySyncFailed>
+  <UWU_FinalizeAbilitySyncFailed>Оружие «{0}» настроено, но не удалось обновить его способности. Для получения подробной информации посмотрите журнал.</UWU_FinalizeAbilitySyncFailed>
   <!-- EN: {0} was customized, but the final color could not be applied. See error log for more information. -->
-  <UWU_FinalizeColorFailed>{0} настроен, но не удалось применить окончательный цвет. Для получения подробной информации посмотрите журнал.</UWU_FinalizeColorFailed>
+  <UWU_FinalizeColorFailed>Оружие «{0}» настроено, но не удалось применить окончательный цвет. Для получения подробной информации посмотрите журнал.</UWU_FinalizeColorFailed>
   <!-- EN: {0}'s ideoligion color. This weapon is a relic of the {1} ideoligion. -->
   <UWU_RelicIdeoColorTip>Цвет идеолигии {0}. Это оружие является реликвией идеолигии {1}.</UWU_RelicIdeoColorTip>
   <!-- Settings: Section headers -->
@@ -207,7 +207,7 @@
   <!-- EN:  (vanilla) -->
   <UWU_VanillaSuffix> (ванильный)</UWU_VanillaSuffix>
   <!-- EN:  (experimental) -->
-  <UWU_ExperimentalSuffix> (экспериментально)</UWU_ExperimentalSuffix>
+  <UWU_ExperimentalSuffix> (экспериментальный)</UWU_ExperimentalSuffix>
   <!-- EN:  (requires {0}) -->
   <UWU_RequiresSuffix> (требуется {0})</UWU_RequiresSuffix>
   <!-- EN:  (included by archotech) -->
@@ -230,9 +230,9 @@
   <!-- EN: The trait refund rate has no effect while the trait cost multiplier is 0%. -->
   <UWU_RefundRateNoEffect>Процент возврата не действует, когда множитель стоимости свойств равен 0%.</UWU_RefundRateNoEffect>
   <!-- EN: Derive base cost from crafting recipe -->
-  <UWU_UseRecipeBaseCost>Использовать стоимость из рецепта крафта</UWU_UseRecipeBaseCost>
+  <UWU_UseRecipeBaseCost>Использовать стоимость из рецепта изготовления</UWU_UseRecipeBaseCost>
   <!-- EN: When enabled, the cost of adding a trait will be based on the weapon's crafting recipe. When disabled, every weapon of the same tech level will use the same flat cost, so cheap weapons no longer have cheap traits. Default: {0}. -->
-  <UWU_UseRecipeBaseCostDesc>При включении стоимость добавления свойства зависит от рецепта крафта оружия. При отключении для всего оружия одного технологического уровня используется одна и та же фиксированная стоимость, так что у дешёвого оружия свойства больше не стоят дёшево. По умолчанию: {0}.</UWU_UseRecipeBaseCostDesc>
+  <UWU_UseRecipeBaseCostDesc>При включении стоимость добавления свойства зависит от рецепта изготовления оружия. При отключении для всего оружия одного технологического уровня используется одна и та же фиксированная стоимость, так что у дешёвого оружия свойства больше не стоят дёшево. По умолчанию: {0}.</UWU_UseRecipeBaseCostDesc>
   <!-- EN: Rare trait cost cap: {0}x -->
   <UWU_RarityCostCap>Предел стоимости редких свойств: {0}x</UWU_RarityCostCap>
   <!-- EN: A trait's rarity is how rarely it appears on unique weapons found in the world. Rarer traits cost more, up to this many times their base cost. At 1x, rarity does not affect cost. Default: {0}x. -->
@@ -253,21 +253,21 @@
   <!-- EN: When enabled, a weapon can only be customized after researching {0}, {1} or {2}, depending on its tech level. When disabled, these projects will be hidden from the research window. Default: {3}. -->
   <UWU_RequireCustomizationResearchDesc>При включении оружие можно настроить только после исследования «{0}», «{1}» или «{2}», в зависимости от его технологического уровня. При отключении эти исследования будут скрыты с экрана исследований. По умолчанию: {3}.</UWU_RequireCustomizationResearchDesc>
   <!-- EN: Require weapon crafting research -->
-  <UWU_RequireRecipeResearch>Требовать исследование крафта оружия</UWU_RequireRecipeResearch>
+  <UWU_RequireRecipeResearch>Требовать исследование для изготовления оружия</UWU_RequireRecipeResearch>
   <!-- EN: When enabled, a weapon can only be customized once the research needed to craft it is complete. For example, customizing a {0} will require {1}. Default: {2}. -->
-  <UWU_RequireRecipeResearchDesc>При включении оружие можно настроить только после завершения исследования, необходимого для его крафта. Например, для настройки {0} потребуется исследование «{1}». По умолчанию: {2}.</UWU_RequireRecipeResearchDesc>
+  <UWU_RequireRecipeResearchDesc>При включении оружие можно настроить только после завершения исследования, необходимого для его изготовления. Например, для настройки оружия «{0}» потребуется исследование «{1}». По умолчанию: {2}.</UWU_RequireRecipeResearchDesc>
   <!-- EN: Require appropriate workbench -->
   <UWU_RequireWorkbench>Требовать соответствующий верстак</UWU_RequireWorkbench>
   <!-- EN: When enabled, a weapon must be customized at a workbench of its own tech level. When disabled, any workbench that can craft weapons will do. Default: {0}. -->
   <UWU_RequireWorkbenchDesc>При включении оружие нужно настраивать на верстаке его технологического уровня. При отключении подойдёт любой верстак, способный создавать оружие. По умолчанию: {0}.</UWU_RequireWorkbenchDesc>
   <!-- EN: Allow customizing uncraftable weapons -->
-  <UWU_AllowUncraftable>Разрешить настройку некрафтового оружия</UWU_AllowUncraftable>
+  <UWU_AllowUncraftable>Разрешить настройку оружия без рецепта</UWU_AllowUncraftable>
   <!-- EN: When enabled, weapons that have no crafting recipe can also be customized. Default: {0}. -->
-  <UWU_AllowUncraftableDesc>При включении можно настраивать и оружие, у которого нет рецепта крафта. По умолчанию: {0}.</UWU_AllowUncraftableDesc>
+  <UWU_AllowUncraftableDesc>При включении можно настраивать и оружие, у которого нет рецепта изготовления. По умолчанию: {0}.</UWU_AllowUncraftableDesc>
   <!-- EN: Allow customizing ultratech weapons -->
-  <UWU_AllowUltratech>Разрешить настройку ультратехнологического оружия</UWU_AllowUltratech>
+  <UWU_AllowUltratech>Разрешить настройку ультратехнологичного оружия</UWU_AllowUltratech>
   <!-- EN: When enabled, ultratech weapons can be customized once {0} is researched. Default: {1}. -->
-  <UWU_AllowUltratechDesc>При включении ультратехнологическое оружие можно настраивать после исследования «{0}». По умолчанию: {1}.</UWU_AllowUltratechDesc>
+  <UWU_AllowUltratechDesc>При включении ультратехнологичное оружие можно настраивать после исследования «{0}». По умолчанию: {1}.</UWU_AllowUltratechDesc>
   <!-- EN: Always enabled while "Allow customizing archotech weapons" is enabled, because both need the same research. -->
   <UWU_AllowUltratechImpliedDesc>Всегда включено, пока включена опция «Разрешить настройку архотехнологического оружия», потому что оба уровня требуют одного и того же исследования.</UWU_AllowUltratechImpliedDesc>
   <!-- EN: Allow customizing archotech weapons -->
@@ -279,11 +279,11 @@
   <!-- EN: When enabled, customizing a weapon will require crafting skill. The options below set whose skill counts and how much is needed. Default: {0}. -->
   <UWU_SkillCheckEnableDesc>При включении для настройки оружия потребуется навык ремесла. Параметры ниже задают, чей навык учитывается и сколько его нужно. По умолчанию: {0}.</UWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
-  <UWU_SkillCheckSubject>Проверка навыка применяется к</UWU_SkillCheckSubject>
+  <UWU_SkillCheckSubject>Кто должен обладать навыком</UWU_SkillCheckSubject>
   <!-- EN: The colonist whose skill must meet the requirement. -->
   <UWU_SkillCheckSubjectDesc>Поселенец, чей навык должен соответствовать требованию.</UWU_SkillCheckSubjectDesc>
   <!-- EN: No one -->
-  <UWU_SkillCheckSubjectNone>Ни к кому</UWU_SkillCheckSubjectNone>
+  <UWU_SkillCheckSubjectNone>Никто</UWU_SkillCheckSubjectNone>
   <!-- EN: Anyone can customize weapons. -->
   <UWU_SkillCheckSubjectNoneDesc>Настраивать оружие может кто угодно.</UWU_SkillCheckSubjectNoneDesc>
   <!-- EN: The colonist doing the work -->
@@ -301,13 +301,13 @@
   <!-- EN: Skill requirement -->
   <UWU_SkillCheckKind>Требование к навыку</UWU_SkillCheckKind>
   <!-- EN: How much skill is required. -->
-  <UWU_SkillCheckKindDesc>Сколько навыка требуется.</UWU_SkillCheckKindDesc>
+  <UWU_SkillCheckKindDesc>Какой уровень навыка требуется.</UWU_SkillCheckKindDesc>
   <!-- EN: This setting has no effect while the skill check applies to no one. -->
   <UWU_SkillCheckKindNoEffect>Эта настройка не действует, пока проверка навыка ни к кому не применяется.</UWU_SkillCheckKindNoEffect>
   <!-- EN: Based on the weapon's crafting recipe -->
-  <UWU_SkillCheckKindRecipe>По рецепту крафта оружия</UWU_SkillCheckKindRecipe>
+  <UWU_SkillCheckKindRecipe>По рецепту изготовления оружия</UWU_SkillCheckKindRecipe>
   <!-- EN: Use the skill requirements of the weapon's crafting recipe, so anyone who could craft a weapon can customize it. A weapon without a recipe will require a minimum crafting skill for its tech level: {0}. -->
-  <UWU_SkillCheckKindRecipeDesc>Используются требования к навыкам из рецепта крафта оружия, так что настроить его может любой, кто мог бы его создать. Для оружия без рецепта потребуется минимальный навык ремесла в зависимости от технологического уровня: {0}.</UWU_SkillCheckKindRecipeDesc>
+  <UWU_SkillCheckKindRecipeDesc>Используются требования к навыкам из рецепта изготовления оружия, так что настроить его может любой, кто мог бы его создать. Для оружия без рецепта потребуется минимальный навык ремесла в зависимости от технологического уровня: {0}.</UWU_SkillCheckKindRecipeDesc>
   <!-- EN: {0} {1} -->
   <UWU_SkillCheckTierEntry>{0} {1}</UWU_SkillCheckTierEntry>
   <!-- EN: Based on the weapon's tech level ({0}) -->
@@ -342,9 +342,9 @@
   <!-- EN: Some traits, such as gold inlay and tox rounds, set the color of the weapon. When enabled, a weapon with one of these traits will always use that color. When disabled, adding the trait will select its color, but any other color can be picked instead. Default: {0}. -->
   <UWU_EnforceTraitColorsDesc>Некоторые свойства, например золотая инкрустация и токсичные патроны, задают цвет оружия. При включении оружие с таким свойством всегда будет иметь этот цвет. При отключении добавление свойства выберет его цвет, но можно будет выбрать и любой другой. По умолчанию: {0}.</UWU_EnforceTraitColorsDesc>
   <!-- EN: Enforce lone trait restrictions -->
-  <UWU_EnforceSoleTrait>Ограничивать единственное свойство</UWU_EnforceSoleTrait>
+  <UWU_EnforceSoleTrait>Соблюдать правило единственного свойства</UWU_EnforceSoleTrait>
   <!-- EN: Some traits never appear as the only trait on a unique weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
-  <UWU_EnforceSoleTraitDesc>Некоторые свойства никогда не бывают единственными на уникальном оружии, найденном в мире. При включении то же ограничение действует при настройке. По умолчанию: {0}.</UWU_EnforceSoleTraitDesc>
+  <UWU_EnforceSoleTraitDesc>Некоторые свойства никогда не бывают единственными на уникальном оружии, найденном в мире. При включении то же ограничение будет действовать при настройке. По умолчанию: {0}.</UWU_EnforceSoleTraitDesc>
   <!-- EN: Trait count limit -->
   <UWU_TraitLimit>Ограничение количества свойств</UWU_TraitLimit>
   <!-- EN: The number of traits a weapon can have. -->
@@ -373,7 +373,7 @@
   <!-- EN: Enable ground weapon right-click menu -->
   <UWU_EnableGroundCustomization>Включить контекстное меню для оружия на земле</UWU_EnableGroundCustomization>
   <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize button. Default: {0}. -->
-  <UWU_EnableGroundCustomizationDesc>При включении щелчок правой кнопкой мыши по оружию на земле предлагает его настроить. При отключении контекстное меню остаётся короче, а оружие по-прежнему можно настроить, выбрав его и нажав кнопку «Настроить». По умолчанию: {0}.</UWU_EnableGroundCustomizationDesc>
+  <UWU_EnableGroundCustomizationDesc>При включении щелчок правой кнопкой мыши по оружию на земле предложит его настроить. При отключении контекстное меню останется короче, а оружие по-прежнему можно будет настроить, выбрав его и нажав кнопку «Настроить». По умолчанию: {0}.</UWU_EnableGroundCustomizationDesc>
   <!-- Settings: Haul planner -->
   <!-- EN: Sequential -->
   <UWU_HaulPlannerSequential>Последовательный</UWU_HaulPlannerSequential>

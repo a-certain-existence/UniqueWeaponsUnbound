@@ -38,7 +38,7 @@
   <!-- EN: no unique variant -->
   <UWU_DevNoUniqueVariant>no hay variante única</UWU_DevNoUniqueVariant>
   <!-- EN: base variant upgrades disabled -->
-  <UWU_DevDefConversionDisabled>mejoras de la variante base desactivadas</UWU_DevDefConversionDisabled>
+  <UWU_DevDefConversionDisabled>conversión de armas base desactivada</UWU_DevDefConversionDisabled>
   <!-- {0} = tech level label, injected lowercase (ultra, arqueoteca) -->
   <!-- EN: {0} is beyond comprehension -->
   <UWU_DevTechLevelBeyondComprehension>el nivel tecnológico {0} está más allá de toda comprensión</UWU_DevTechLevelBeyondComprehension>
@@ -286,7 +286,7 @@
   <!-- EN: Minimum weapon quality: {0} -->
   <UWU_MinimumQuality>Calidad mínima del arma: {0}</UWU_MinimumQuality>
   <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
-  <UWU_MinimumQualityDesc>La calidad más baja que puede tener un arma para poder personalizarla. Con horrible, cualquier arma sirve. Por defecto: {0}.</UWU_MinimumQualityDesc>
+  <UWU_MinimumQualityDesc>La calidad más baja que puede tener un arma para poder personalizarla. Con la calidad "horrible", cualquier arma sirve. Por defecto: {0}.</UWU_MinimumQualityDesc>
   <!-- EN: Require customization research -->
   <UWU_RequireCustomizationResearch>Exigir investigación de personalización</UWU_RequireCustomizationResearch>
   <!-- {0} = unique smithing, {1} = unique machining, {2} = unique fabrication (research labels) -->
@@ -341,7 +341,7 @@
   <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
   <UWU_SkillCheckSubjectMapDesc>Al menos un colono del mapa del arma debe tener la habilidad. El colono que hace el trabajo no la necesita.</UWU_SkillCheckSubjectMapDesc>
   <!-- EN: The most skilled colonist anywhere -->
-  <UWU_SkillCheckSubjectWorld>El colono más hábil de todo el mundo</UWU_SkillCheckSubjectWorld>
+  <UWU_SkillCheckSubjectWorld>El colono más hábil, esté donde esté</UWU_SkillCheckSubjectWorld>
   <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
   <UWU_SkillCheckSubjectWorldDesc>Al menos uno de tus colonos debe tener la habilidad, esté donde esté, incluso en caravanas y transportes.</UWU_SkillCheckSubjectWorldDesc>
   <!-- EN: Skill requirement -->
@@ -420,7 +420,7 @@
   <!-- EN: Restrict available traits to discovered weapons -->
   <UWU_RestrictTraitsToDiscovered>Limitar los rasgos disponibles a las armas descubiertas</UWU_RestrictTraitsToDiscovered>
   <!-- EN: When enabled, only traits found on unique weapons on your maps or in your caravans can be added. Weapons hidden by fog, sealed away or carried by hostiles do not count. When disabled, every trait can be added. Default: {0}. -->
-  <UWU_RestrictTraitsToDiscoveredDesc>Si está activado, solo se podrán añadir los rasgos presentes en armas únicas de tus mapas o de tus caravanas. Las armas ocultas por la niebla, selladas o en manos de hostiles no cuentan. Si está desactivado, se podrá añadir cualquier rasgo. Por defecto: {0}.</UWU_RestrictTraitsToDiscoveredDesc>
+  <UWU_RestrictTraitsToDiscoveredDesc>Si está activado, solo se podrán añadir los rasgos presentes en armas únicas de tus mapas o de tus caravanas. No cuentan las armas selladas, las que estén en zonas sin revelar ni las que estén en manos de hostiles. Si está desactivado, se podrá añadir cualquier rasgo. Por defecto: {0}.</UWU_RestrictTraitsToDiscoveredDesc>
   <!-- EN: Enable ground weapon right-click menu -->
   <UWU_EnableGroundCustomization>Activar el menú contextual de las armas en el suelo</UWU_EnableGroundCustomization>
   <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize button. Default: {0}. -->

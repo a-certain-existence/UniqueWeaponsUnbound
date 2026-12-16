@@ -30,3 +30,22 @@ our corrections at the time, and no further contributions are expected.
 | fabrication bench | высокоточный станок | сборочный стол | vanilla building label |
 
 Add rows here whenever a native review lands corrections.
+
+## Weapon and trait labels in case slots (2026-12-16, ported from the Persona Weapons Unbound review)
+
+A weapon or trait label arrives in the nominative and Russian needs another
+case in almost every slot, so `Настройка {0} прервана` rendered as
+"Настройка импульсная винтовка прервана". Every such string puts a
+declinable head noun in front and quotes the label: `Настройка оружия «{0}»
+прервана`, `добавляет свойство «{0}» оружию «{1}»`, `Конфликтует со
+свойством «{0}»`, `Оружие «{0}» настроено`, `требуется качество «{0}» или
+выше`. `{lookup: {0}; Case; 1}` is not used on purpose: a named weapon or a
+modded label misses `Case.txt`, and a miss comes back lowercased.
+
+From the same port: `изготовление` for crafting in every in-game string
+(vanilla ru has no `крафт`. The Workshop page keeps the slang because it has
+no bytes to spare), `ультратехнологичный` as Core `TechLevel_Ultra` spells
+it, `идеолигия` for the ideoligion colour and relic lines, `Соблюдать
+правило единственного свойства` for the lone trait setting, and the skill
+check radio group headed `Кто должен обладать навыком` so its options stay
+nominative.

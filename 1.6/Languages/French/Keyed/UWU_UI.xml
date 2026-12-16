@@ -57,7 +57,7 @@
   <!-- EN: no unique variant -->
   <UWU_DevNoUniqueVariant>aucune variante unique</UWU_DevNoUniqueVariant>
   <!-- EN: base variant upgrades disabled -->
-  <UWU_DevDefConversionDisabled>amélioration des variantes de base désactivée</UWU_DevDefConversionDisabled>
+  <UWU_DevDefConversionDisabled>transformation en armes uniques désactivée</UWU_DevDefConversionDisabled>
   <!-- {0} = a tech level label (ultra, archotech), injected lowercase. -->
   <!-- EN: {0} is beyond comprehension -->
   <UWU_DevTechLevelBeyondComprehension>{0} dépasse l'entendement</UWU_DevTechLevelBeyondComprehension>
@@ -347,7 +347,7 @@
   <!-- EN: Require minimum crafting skill -->
   <UWU_SkillCheckEnable>Exiger un niveau minimal en artisanat</UWU_SkillCheckEnable>
   <!-- EN: When enabled, customizing a weapon will require crafting skill. The options below set whose skill counts and how much is needed. Default: {0}. -->
-  <UWU_SkillCheckEnableDesc>Si cette option est activée, la personnalisation d'une arme exige un niveau en artisanat. Les options ci-dessous indiquent de qui la compétence est prise en compte et quel niveau est exigé. Par défaut : {0}.</UWU_SkillCheckEnableDesc>
+  <UWU_SkillCheckEnableDesc>Si cette option est activée, la personnalisation d'une arme exige un niveau en artisanat. Les options ci-dessous indiquent quel colon doit avoir la compétence et quel niveau est exigé. Par défaut : {0}.</UWU_SkillCheckEnableDesc>
   <!-- EN: Skill check applies to -->
   <UWU_SkillCheckSubject>La vérification de compétence s'applique à</UWU_SkillCheckSubject>
   <!-- EN: The colonist whose skill must meet the requirement. -->

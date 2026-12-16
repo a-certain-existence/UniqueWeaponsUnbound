@@ -127,15 +127,15 @@
   <!-- EN: Cannot be the only trait -->
   <UWU_CannotBeOnlyTrait>不能作为唯一的特性</UWU_CannotBeOnlyTrait>
   <!-- EN: Only on weapons held by hostiles -->
-  <UWU_OnlyOnHostiles>仅限敌人持有的武器</UWU_OnlyOnHostiles>
+  <UWU_OnlyOnHostiles>仅见于敌人持有的武器</UWU_OnlyOnHostiles>
   <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
-  <UWU_LastTraitSourceWarning>警告：这是你唯一拥有该特性的武器。移除该特性后，在找到另一把带有它的武器之前，你将无法把它添加到其他武器上。</UWU_LastTraitSourceWarning>
+  <UWU_LastTraitSourceWarning>警告：这是你唯一一把带有该特性的武器。移除该特性后，在找到另一把带有它的武器之前，你将无法把它添加到其他武器上。</UWU_LastTraitSourceWarning>
   <!-- EN: No traits match your search. -->
   <UWU_NoTraitsMatchSearch>没有符合搜索条件的特性。</UWU_NoTraitsMatchSearch>
   <!-- EN: No traits available yet.\n\nFind unique weapons through quests or exploration to unlock their traits. -->
   <UWU_NoTraitsDiscovered>暂无可用的特性。\n\n通过任务或探索找到特化武器，即可解锁其特性。</UWU_NoTraitsDiscovered>
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
-  <UWU_NoTraitsAfterHideNegative>这把武器所有可用的特性都是负面的。请关闭下方的“隐藏负面特性”以查看它们。</UWU_NoTraitsAfterHideNegative>
+  <UWU_NoTraitsAfterHideNegative>这把武器所有可用的特性都是负面的。请关闭下方的「隐藏负面特性」以查看它们。</UWU_NoTraitsAfterHideNegative>
   <!-- EN: No traits are compatible with this weapon. -->
   <UWU_NoTraitsAvailable>没有与这把武器兼容的特性。</UWU_NoTraitsAvailable>
 
@@ -307,7 +307,7 @@
   <!-- EN: The colonist doing the work -->
   <UWU_SkillCheckSubjectPawn>执行工作的殖民者</UWU_SkillCheckSubjectPawn>
   <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
-  <UWU_SkillCheckSubjectPawnDesc>被命令自定义武器的殖民者自己必须具备该技能。</UWU_SkillCheckSubjectPawnDesc>
+  <UWU_SkillCheckSubjectPawnDesc>接到自定义命令的殖民者自己必须具备该技能。</UWU_SkillCheckSubjectPawnDesc>
   <!-- EN: The most skilled colonist on the map -->
   <UWU_SkillCheckSubjectMap>地图上技能最高的殖民者</UWU_SkillCheckSubjectMap>
   <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
@@ -315,7 +315,7 @@
   <!-- EN: The most skilled colonist anywhere -->
   <UWU_SkillCheckSubjectWorld>任意位置技能最高的殖民者</UWU_SkillCheckSubjectWorld>
   <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
-  <UWU_SkillCheckSubjectWorldDesc>你的殖民者中至少要有一人具备该技能，无论对方身在何处，包括远行队和运输舱中。</UWU_SkillCheckSubjectWorldDesc>
+  <UWU_SkillCheckSubjectWorldDesc>你的殖民者中至少要有一人具备该技能，无论身在何处，包括远行队和运输舱中。</UWU_SkillCheckSubjectWorldDesc>
   <!-- EN: Skill requirement -->
   <UWU_SkillCheckKind>技能要求</UWU_SkillCheckKind>
   <!-- EN: How much skill is required. -->
