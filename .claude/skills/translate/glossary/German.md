@@ -116,7 +116,8 @@ Maschinenbau / Fabrikation einzigartiger Waffen** (vanilla stem + genitive; the
 middle one is the weakest literally, since Maschinenbau means mechanical
 engineering, but stem recognizability was judged worth more than precision) with
 subject nouns **Schmiedekunst / Maschinenbau / Fabrikation für einzigartige
-Waffen**; haul planner modes **Sequenziell / Sammelnd / Gründlich**; haul plan
+Waffen**; haul planner modes **Sequenziell / Sammelgang / Gründlich** (Sammelgang
+since 2026-12-16, shared with Persona Weapons Unbound; it was Sammelnd); haul plan
 **Transportplan** and section header **Zutatentransport** (reshaped from
 `Haul.label` = Tragen, since Trageplan is not a recognizable German word); net
 refund/cost **Nettoerstattung / Nettokosten** (vanilla de has no word for refund

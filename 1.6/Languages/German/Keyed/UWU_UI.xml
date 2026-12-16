@@ -410,12 +410,12 @@
   <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
   <UWU_HaulPlannerSequentialDesc>Kolonisten tragen jeweils einen Zutatenstapel und nehmen immer den nächstgelegenen zuerst, genau wie bei Aufträgen. Das ist einfach und vorhersehbar, bedeutet bei teuren Anpassungen aber viele kurze Wege.</UWU_HaulPlannerSequentialDesc>
   <!-- EN: Sweep -->
-  <UWU_HaulPlannerSweep>Sammelnd</UWU_HaulPlannerSweep>
+  <UWU_HaulPlannerSweep>Sammelgang</UWU_HaulPlannerSweep>
   <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
   <UWU_HaulPlannerSweepDesc>Kolonisten planen voraus, nutzen freien Platz im Inventar, um mehr auf einmal zu tragen, und wählen einen kürzeren Weg zwischen den Aufnahmepunkten. Das braucht weit weniger Wege als 'Sequenziell' und wirkt sich kaum auf die Leistung aus.</UWU_HaulPlannerSweepDesc>
   <!-- EN: Thorough -->
   <UWU_HaulPlannerThorough>Gründlich</UWU_HaulPlannerThorough>
   <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
-  <UWU_HaulPlannerThoroughDesc>Wie 'Sammelnd', aber Kolonisten wägen zusätzlich ab, aus welchen Stapeln sie nehmen, wenn mehrere zur Wahl stehen, statt immer den nächsten zu nehmen. Die Planung dauert länger, findet aber meist die kürzesten Wege, wenn Zutaten verstreut liegen oder die Tragekapazität knapp ist. Bei zu komplexen Transporten fällt der Modus auf 'Sammelnd' zurück.</UWU_HaulPlannerThoroughDesc>
+  <UWU_HaulPlannerThoroughDesc>Wie 'Sammelgang', aber Kolonisten wägen zusätzlich ab, aus welchen Stapeln sie nehmen, wenn mehrere zur Wahl stehen, statt immer den nächsten zu nehmen. Die Planung dauert länger, findet aber meist die kürzesten Wege, wenn Zutaten verstreut liegen oder die Tragekapazität knapp ist. Bei zu komplexen Transporten fällt der Modus auf 'Sammelgang' zurück.</UWU_HaulPlannerThoroughDesc>
 
 </LanguageData>
