@@ -25,7 +25,7 @@ Modifier les traits n'est pas gratuit. Le système de coût utilise la recette d
 [list]
 [*]Choisissez parmi les palettes de couleurs d'arme, de structure et, avec Ideology, d'idéoligion
 [*]Parcourez les variantes de texture pour les armes disposant de plusieurs styles visuels
-[*]Générez automatiquement des noms grâce à la grammaire du jeu de base, ou saisissez le vôtre
+[*]Générez automatiquement des noms grâce à la grammaire du jeu de base, ou saisissez votre propre nom
 [*]Les couleurs verrouillées par un trait sont clairement indiquées, pour que vous sachiez quel trait contrôle la couleur
 [/list]
 
@@ -47,7 +47,7 @@ La personnalisation est conditionnée par trois niveaux de recherche, qui reflè
 [h2]Prise en charge du DLC Ideology[/h2]
 [list]
 [*]Les reliques Ideology peuvent être personnalisées tout en conservant leur statut de relique
-[*]Les noms des reliques restent verrouillés et ne peuvent être modifiés que lors de la réforme d'une idéoligion, comme prévu
+[*]Les noms des reliques restent verrouillés et ne peuvent être modifiés que lors de la réforme d'une idéoligion, comme le prévoit le jeu de base
 [*]Les superpositions de couleur de l'idéoligion et de couleur favorite apparaissent dans le sélecteur de couleur
 [/list]
 
