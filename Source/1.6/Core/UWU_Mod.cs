@@ -592,9 +592,10 @@ namespace UniqueWeaponsUnbound
 
         // The trait count limit, a radio group that closes the Miscellaneous
         // section so its rows do not split the checkboxes above. The
-        // by-quality row's label and tooltip are built from the rule table
+        // by-quality rows' labels and tooltips are built from the rule tables
         // (see QualityLimitLevels and QualityLimitSummary), so the text cannot
-        // drift from what TraitLimitRules enforces.
+        // drift from what TraitLimitRules enforces. The two rows share their
+        // strings and differ only in the numbers.
         private const float TraitLimitOptionIndent = 16f;
 
         private static void DrawTraitLimitSettings(Listing_Standard listing)
@@ -605,14 +606,21 @@ namespace UniqueWeaponsUnbound
             DrawTraitLimitOption(listing, TraitLimitMode.Vanilla,
                 "UWU_TraitLimitVanilla".Translate() + "UWU_DefaultSuffix".Translate(),
                 "UWU_TraitLimitVanillaDesc".Translate());
-            DrawTraitLimitOption(listing, TraitLimitMode.ByQuality,
-                "UWU_TraitLimitByQuality".Translate(QualityLimitLevels()),
-                "UWU_TraitLimitByQualityDesc".Translate(
-                    QualityLimitSummary(),
-                    TraitLimitRules.LowestQualityWithTraits.GetLabel()));
+            DrawQualityTraitLimitOption(listing, TraitLimitMode.ByQuality);
+            DrawQualityTraitLimitOption(listing, TraitLimitMode.ByQualityExtended);
             DrawTraitLimitOption(listing, TraitLimitMode.Unlimited,
                 "UWU_TraitLimitUnlimited".Translate(),
                 "UWU_TraitLimitUnlimitedDesc".Translate());
+        }
+
+        private static void DrawQualityTraitLimitOption(
+            Listing_Standard listing, TraitLimitMode mode)
+        {
+            DrawTraitLimitOption(listing, mode,
+                "UWU_TraitLimitByQuality".Translate(QualityLimitLevels(mode)),
+                "UWU_TraitLimitByQualityDesc".Translate(
+                    QualityLimitSummary(mode),
+                    TraitLimitRules.LowestQualityWithTraits(mode).GetLabel()));
         }
 
         private static void DrawTraitLimitOption(
@@ -626,27 +634,27 @@ namespace UniqueWeaponsUnbound
             }
         }
 
-        // The by-quality limits compressed for the radio label
+        // A by-quality mode's limits compressed for the radio label
         // ("0/0/0/1/2/3/3"), awful first. Every quality is listed, zeroes
         // included, so the row reads as one entry per quality the way the
         // tech-level skill row reads as one per tech level.
-        private static string QualityLimitLevels()
+        private static string QualityLimitLevels(TraitLimitMode mode)
         {
             var parts = new List<string>();
             foreach (QualityCategory quality in QualityUtility.AllQualityCategories)
-                parts.Add(TraitLimitRules.QualityLimit(quality).ToString());
+                parts.Add(TraitLimitRules.MaxTraits(mode, quality).ToString());
             return string.Join("/", parts);
         }
 
         // The same table spelled out for the tooltip ("good 1, excellent 2,
         // ..."), from the lowest quality that can hold a trait; the tooltip
         // covers the qualities below it in a sentence of their own.
-        private static string QualityLimitSummary()
+        private static string QualityLimitSummary(TraitLimitMode mode)
         {
             var parts = new List<string>();
             foreach (QualityCategory quality in QualityUtility.AllQualityCategories)
             {
-                int limit = TraitLimitRules.QualityLimit(quality);
+                int limit = TraitLimitRules.MaxTraits(mode, quality);
                 if (limit > 0)
                     parts.Add("UWU_TraitLimitQualityEntry".Translate(quality.GetLabel(), limit));
             }

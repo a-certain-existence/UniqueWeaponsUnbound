@@ -12,6 +12,9 @@ namespace UniqueWeaponsUnbound
         Vanilla,
         // Scaled by the weapon's quality, see TraitLimitRules.QualityLimits.
         ByQuality,
+        // The same scale with a fourth trait for legendary weapons, see
+        // TraitLimitRules.ExtendedQualityLimits.
+        ByQualityExtended,
         // No limit; only trait conflicts stop an addition.
         Unlimited,
     }
@@ -38,28 +41,19 @@ namespace UniqueWeaponsUnbound
         // vanilla-generated unique ever starts above its limit.
         private static readonly int[] QualityLimits = { 0, 0, 0, 1, 2, 3, 3 };
 
-        // The by-quality limit for one quality. Indexes past the table (a
-        // quality tier added by another mod) take the top tier's limit.
-        public static int QualityLimit(QualityCategory quality)
-        {
-            int index = (int)quality;
-            if (index >= QualityLimits.Length)
-                index = QualityLimits.Length - 1;
-            return QualityLimits[index];
-        }
+        // The extended by-quality limits: the table above, except that
+        // legendary goes one past anything vanilla generates.
+        private static readonly int[] ExtendedQualityLimits = { 0, 0, 0, 1, 2, 3, 4 };
 
-        // The lowest quality the by-quality mode lets hold a trait at all.
-        public static QualityCategory LowestQualityWithTraits
+        // The lowest quality a mode lets hold a trait at all.
+        public static QualityCategory LowestQualityWithTraits(TraitLimitMode mode)
         {
-            get
+            foreach (QualityCategory quality in QualityUtility.AllQualityCategories)
             {
-                for (int i = 0; i < QualityLimits.Length; i++)
-                {
-                    if (QualityLimits[i] > 0)
-                        return (QualityCategory)i;
-                }
-                return QualityCategory.Legendary;
+                if (MaxTraits(mode, quality) > 0)
+                    return quality;
             }
+            return QualityCategory.Legendary;
         }
 
         // The limit under a given mode. A null quality means the weapon has
@@ -73,24 +67,34 @@ namespace UniqueWeaponsUnbound
                 case TraitLimitMode.Unlimited:
                     return NoLimit;
                 case TraitLimitMode.ByQuality:
-                    return quality.HasValue ? QualityLimit(quality.Value) : VanillaMaxTraits;
+                    return LimitFromTable(QualityLimits, quality);
+                case TraitLimitMode.ByQualityExtended:
+                    return LimitFromTable(ExtendedQualityLimits, quality);
                 default:
                     return VanillaMaxTraits;
             }
         }
 
+        // Indexes past the table (a quality tier added by another mod) take
+        // the top tier's limit.
+        private static int LimitFromTable(int[] limits, QualityCategory? quality)
+        {
+            if (!quality.HasValue)
+                return VanillaMaxTraits;
+            int index = (int)quality.Value;
+            if (index >= limits.Length)
+                index = limits.Length - 1;
+            return limits[index];
+        }
+
         // The limit for a weapon under the current settings. The dev god-mode
-        // edit ignores the quality scaling: quality is a prerequisite there
-        // like any other, and it skips those, while the flat limits are trait
-        // rules it has always kept.
-        public static int MaxTraitsFor(Thing weapon, bool godMode = false)
+        // edit never asks: it takes NoLimit instead.
+        public static int MaxTraitsFor(Thing weapon)
         {
             TraitLimitMode mode = UWU_Mod.Settings.traitLimitMode;
-            if (mode != TraitLimitMode.ByQuality || godMode)
-                return MaxTraits(mode, null);
-            if (!weapon.TryGetQuality(out QualityCategory quality))
-                return MaxTraits(mode, null);
-            return MaxTraits(mode, quality);
+            return weapon.TryGetQuality(out QualityCategory quality)
+                ? MaxTraits(mode, quality)
+                : MaxTraits(mode, null);
         }
     }
 }

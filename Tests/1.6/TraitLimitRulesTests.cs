@@ -6,7 +6,7 @@ using Xunit;
 
 namespace UniqueWeaponsUnbound.Tests
 {
-    // Covers the trait count limit: the by-quality table, the per-weapon
+    // Covers the trait count limit: the by-quality tables, the per-weapon
     // limit under each mode, and the settings migration from the checkbox the
     // mode replaced. The dialog's add-a-trait check and the entry gate both
     // translate their rejection text, which needs a loaded language, so they
@@ -61,56 +61,64 @@ namespace UniqueWeaponsUnbound.Tests
         }
 
         [Theory]
-        [InlineData(QualityCategory.Awful, 0)]
-        [InlineData(QualityCategory.Poor, 0)]
-        [InlineData(QualityCategory.Normal, 0)]
-        [InlineData(QualityCategory.Good, 1)]
-        [InlineData(QualityCategory.Excellent, 2)]
-        [InlineData(QualityCategory.Masterwork, 3)]
-        [InlineData(QualityCategory.Legendary, 3)]
-        public void QualityLimit_FollowsTheTable(QualityCategory quality, int expected)
+        [InlineData(QualityCategory.Awful, 0, 0)]
+        [InlineData(QualityCategory.Poor, 0, 0)]
+        [InlineData(QualityCategory.Normal, 0, 0)]
+        [InlineData(QualityCategory.Good, 1, 1)]
+        [InlineData(QualityCategory.Excellent, 2, 2)]
+        [InlineData(QualityCategory.Masterwork, 3, 3)]
+        [InlineData(QualityCategory.Legendary, 3, 4)]
+        public void MaxTraits_QualityModes_FollowTheirTables(
+            QualityCategory quality, int expected, int expectedExtended)
         {
-            Assert.Equal(expected, TraitLimitRules.QualityLimit(quality));
+            Assert.Equal(expected, TraitLimitRules.MaxTraits(TraitLimitMode.ByQuality, quality));
+            Assert.Equal(expectedExtended,
+                TraitLimitRules.MaxTraits(TraitLimitMode.ByQualityExtended, quality));
         }
 
-        // The table never exceeds vanilla's limit, and the two qualities a
-        // generated unique weapon can have both reach it, so no
-        // vanilla-generated unique starts above its limit.
-        [Fact]
-        public void QualityLimit_NeverExceedsVanilla_AndGeneratedQualitiesReachIt()
+        // The two qualities a generated unique weapon can have both allow
+        // vanilla's three, so no vanilla-generated unique starts above its
+        // limit.
+        [Theory]
+        [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
+        public void MaxTraits_QualityModes_GeneratedQualitiesReachVanilla(TraitLimitMode mode)
         {
-            foreach (QualityCategory quality in Enum.GetValues(typeof(QualityCategory)))
-                Assert.InRange(TraitLimitRules.QualityLimit(quality), 0, TraitLimitRules.VanillaMaxTraits);
-
-            Assert.Equal(TraitLimitRules.VanillaMaxTraits,
-                TraitLimitRules.QualityLimit(QualityCategory.Masterwork));
-            Assert.Equal(TraitLimitRules.VanillaMaxTraits,
-                TraitLimitRules.QualityLimit(QualityCategory.Legendary));
+            Assert.True(TraitLimitRules.MaxTraits(mode, QualityCategory.Masterwork)
+                >= TraitLimitRules.VanillaMaxTraits);
+            Assert.True(TraitLimitRules.MaxTraits(mode, QualityCategory.Legendary)
+                >= TraitLimitRules.VanillaMaxTraits);
         }
 
-        [Fact]
-        public void QualityLimit_NeverDropsAsQualityRises()
+        [Theory]
+        [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
+        public void MaxTraits_QualityModes_NeverDropAsQualityRises(TraitLimitMode mode)
         {
             int previous = 0;
             foreach (QualityCategory quality in Enum.GetValues(typeof(QualityCategory)))
             {
-                int limit = TraitLimitRules.QualityLimit(quality);
+                int limit = TraitLimitRules.MaxTraits(mode, quality);
                 Assert.True(limit >= previous, quality + " allows fewer traits than the quality below it");
                 previous = limit;
             }
         }
 
-        [Fact]
-        public void QualityLimit_PastTheTable_TakesTheTopTier()
+        [Theory]
+        [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
+        public void MaxTraits_QualityModes_PastTheTable_TakeTheTopTier(TraitLimitMode mode)
         {
-            Assert.Equal(TraitLimitRules.QualityLimit(QualityCategory.Legendary),
-                TraitLimitRules.QualityLimit((QualityCategory)9));
+            Assert.Equal(TraitLimitRules.MaxTraits(mode, QualityCategory.Legendary),
+                TraitLimitRules.MaxTraits(mode, (QualityCategory)9));
         }
 
-        [Fact]
-        public void LowestQualityWithTraits_IsGood()
+        [Theory]
+        [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
+        public void LowestQualityWithTraits_IsGood(TraitLimitMode mode)
         {
-            Assert.Equal(QualityCategory.Good, TraitLimitRules.LowestQualityWithTraits);
+            Assert.Equal(QualityCategory.Good, TraitLimitRules.LowestQualityWithTraits(mode));
         }
 
         [Theory]
@@ -125,51 +133,38 @@ namespace UniqueWeaponsUnbound.Tests
                 TraitLimitRules.MaxTraits(TraitLimitMode.Unlimited, quality));
         }
 
-        [Fact]
-        public void MaxTraits_ByQuality_WithoutAQuality_IsVanilla()
+        [Theory]
+        [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
+        public void MaxTraits_QualityModes_WithoutAQuality_AreVanilla(TraitLimitMode mode)
         {
-            Assert.Equal(TraitLimitRules.VanillaMaxTraits,
-                TraitLimitRules.MaxTraits(TraitLimitMode.ByQuality, null));
+            Assert.Equal(TraitLimitRules.VanillaMaxTraits, TraitLimitRules.MaxTraits(mode, null));
         }
 
         [Theory]
-        [InlineData(QualityCategory.Normal, 0)]
-        [InlineData(QualityCategory.Good, 1)]
-        [InlineData(QualityCategory.Excellent, 2)]
-        [InlineData(QualityCategory.Legendary, 3)]
-        public void MaxTraitsFor_ByQuality_ReadsTheWeapon(QualityCategory quality, int expected)
+        [InlineData(TraitLimitMode.ByQuality, QualityCategory.Normal, 0)]
+        [InlineData(TraitLimitMode.ByQuality, QualityCategory.Good, 1)]
+        [InlineData(TraitLimitMode.ByQuality, QualityCategory.Excellent, 2)]
+        [InlineData(TraitLimitMode.ByQuality, QualityCategory.Legendary, 3)]
+        [InlineData(TraitLimitMode.ByQualityExtended, QualityCategory.Normal, 0)]
+        [InlineData(TraitLimitMode.ByQualityExtended, QualityCategory.Masterwork, 3)]
+        [InlineData(TraitLimitMode.ByQualityExtended, QualityCategory.Legendary, 4)]
+        public void MaxTraitsFor_QualityModes_ReadTheWeapon(
+            TraitLimitMode mode, QualityCategory quality, int expected)
         {
-            UseMode(TraitLimitMode.ByQuality);
+            UseMode(mode);
             Assert.Equal(expected, TraitLimitRules.MaxTraitsFor(WeaponOfQuality(quality)));
         }
 
-        [Fact]
-        public void MaxTraitsFor_ByQuality_WeaponWithoutQuality_IsVanilla()
+        [Theory]
+        [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
+        public void MaxTraitsFor_QualityModes_WeaponWithoutQuality_IsVanilla(TraitLimitMode mode)
         {
-            UseMode(TraitLimitMode.ByQuality);
+            UseMode(mode);
             Thing weapon = TraitCostTestHarness.MakeWeapon(
                 "TraitLimitNoQuality_" + Guid.NewGuid().ToString("N"), TechLevel.Industrial);
             Assert.Equal(TraitLimitRules.VanillaMaxTraits, TraitLimitRules.MaxTraitsFor(weapon));
-        }
-
-        // God mode skips prerequisites, and the quality scaling is one: a dev
-        // edit of a normal weapon still gets vanilla's three.
-        [Fact]
-        public void MaxTraitsFor_GodMode_IgnoresQualityScaling_ButKeepsFlatModes()
-        {
-            Thing normal = WeaponOfQuality(QualityCategory.Normal);
-
-            UseMode(TraitLimitMode.ByQuality);
-            Assert.Equal(TraitLimitRules.VanillaMaxTraits,
-                TraitLimitRules.MaxTraitsFor(normal, godMode: true));
-
-            UseMode(TraitLimitMode.Vanilla);
-            Assert.Equal(TraitLimitRules.VanillaMaxTraits,
-                TraitLimitRules.MaxTraitsFor(normal, godMode: true));
-
-            UseMode(TraitLimitMode.Unlimited);
-            Assert.Equal(TraitLimitRules.NoLimit,
-                TraitLimitRules.MaxTraitsFor(normal, godMode: true));
         }
 
         [Fact]
@@ -241,6 +236,7 @@ namespace UniqueWeaponsUnbound.Tests
 
         [Theory]
         [InlineData(TraitLimitMode.ByQuality)]
+        [InlineData(TraitLimitMode.ByQualityExtended)]
         [InlineData(TraitLimitMode.Unlimited)]
         public void StoredMode_LoadsByName(TraitLimitMode mode)
         {

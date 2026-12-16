@@ -50,8 +50,8 @@ namespace UniqueWeaponsUnbound
         // Dev-only god mode, fixed at construction (never re-read from
         // DebugSettings). Changes: no pawn or workbench (both null), nothing
         // costs anything, the progression filter is off, def conversion is
-        // always allowed, the by-quality trait limit falls back to vanilla's
-        // flat three, and Confirm applies the edit instantly.
+        // always allowed, the trait count limit is off (trait conflicts still
+        // apply), and Confirm applies the edit instantly.
         private readonly bool godMode;
         private readonly ThingDef uniqueDef;
         private readonly ThingDef baseDef; // null if unique weapon has no detected base
@@ -224,7 +224,7 @@ namespace UniqueWeaponsUnbound
 
             // Cache the full compatible trait list for this weapon type
             compatibleTraits = TraitValidationUtility.GetCompatibleTraits(uniqueDef);
-            maxTraits = TraitLimitRules.MaxTraitsFor(weapon, godMode);
+            maxTraits = godMode ? TraitLimitRules.NoLimit : TraitLimitRules.MaxTraitsFor(weapon);
 
             // Progression mode: snapshot the player's currently-known trait pool so the
             // RHS list can hide traits the player can't yet see and disable traits only
